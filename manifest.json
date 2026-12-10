@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "网页埋点观察器",
+  "version": "1.0.3",
+  "description": "查看当前网页 dataLayer 中已触发的 gtag 和 GTM 事件。",
+  "minimum_chrome_version": "116",
+  "permissions": ["scripting", "sidePanel", "storage"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "action": {
+    "default_title": "查看当前网页埋点"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  }
+}

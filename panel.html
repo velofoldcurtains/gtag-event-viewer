@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>网页埋点观察器</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <header>
+    <div class="eyebrow">GOOGLE TAG INSPECTOR</div>
+    <h1>网页埋点观察器</h1>
+    <p id="page" class="page">正在连接当前网页…</p>
+  </header>
+
+  <main>
+    <div class="summary">
+      <div><strong id="count">0</strong><span>已保存事件</span></div>
+      <div><strong id="layer-count">0</strong><span>当前页记录</span></div>
+    </div>
+    <div class="controls">
+      <input id="search" type="search" placeholder="筛选事件名" aria-label="筛选事件名">
+      <button id="clear" type="button">一键清空</button>
+      <button id="copy" type="button">复制 JSON</button>
+    </div>
+    <p id="status" class="status" role="status">读取中…</p>
+    <ol id="events" class="events"></ol>
+  </main>
+
+  <footer>
+    展示当前网页 <code>dataLayer</code> 中的 gtag / GTM 事件；这表示网页触发了埋点，不代表 Google 已收到请求。
+  </footer>
+  <script src="collector.js"></script>
+  <script src="panel.js"></script>
+</body>
+</html>

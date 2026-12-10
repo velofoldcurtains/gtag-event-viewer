@@ -1,0 +1,29 @@
+:root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #18211f; background: #f5f7f4; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+header { padding: 22px 20px 18px; background: #193e35; color: white; }
+.eyebrow { font-size: 10px; letter-spacing: .16em; opacity: .72; }
+h1 { margin: 8px 0 9px; font-size: 21px; line-height: 1.2; }
+.page { margin: 0; overflow-wrap: anywhere; color: #d4e6dd; font-size: 12px; line-height: 1.45; }
+main { padding: 16px; }
+.summary { display: flex; gap: 9px; }
+.summary > div { display: flex; flex: 1; flex-direction: column; gap: 3px; padding: 12px; border: 1px solid #dbe3dd; border-radius: 10px; background: white; }
+.summary strong { font-size: 24px; line-height: 1; }
+.summary span { color: #63726a; font-size: 11px; }
+.controls { display: flex; gap: 8px; margin-top: 14px; }
+input { min-width: 0; flex: 1; padding: 9px 10px; border: 1px solid #cbd8cf; border-radius: 8px; background: white; font: inherit; font-size: 13px; }
+button { flex: none; padding: 9px 10px; border: 0; border-radius: 8px; background: #193e35; color: white; font: inherit; font-size: 12px; cursor: pointer; }
+button:hover { background: #2b614f; }
+.controls #clear { background: #dce9df; color: #193e35; }
+.controls #clear:hover { background: #c9dccd; }
+.status { min-height: 19px; margin: 13px 2px 9px; color: #63726a; font-size: 12px; }
+.events { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.event { padding: 11px 12px; border: 1px solid #dbe3dd; border-radius: 9px; background: white; }
+.event-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.event-name { overflow-wrap: anywhere; font-size: 13px; font-weight: 650; }
+.event-source { flex: none; color: #69796f; font-size: 10px; }
+.event-meta { margin-top: 5px; color: #69796f; font-size: 10px; overflow-wrap: anywhere; }
+.event details { margin-top: 7px; }
+.event summary { color: #446f58; font-size: 11px; cursor: pointer; }
+.event pre { max-height: 240px; margin: 8px 0 0; padding: 9px; overflow: auto; border-radius: 6px; background: #f3f6f3; color: #26332b; font-size: 11px; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; }
+footer { padding: 13px 18px 20px; color: #68756b; font-size: 11px; line-height: 1.5; }
